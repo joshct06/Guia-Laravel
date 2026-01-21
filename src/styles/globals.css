@@ -1,0 +1,27 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-laravel-red text-white px-6 py-3 rounded-lg font-medium hover:bg-red-600 transition duration-200;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-laravel-red text-laravel-red px-6 py-3 rounded-lg font-medium hover:bg-laravel-red hover:text-white transition duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition duration-200 p-6;
+  }
+  
+  .tag {
+    @apply bg-laravel-light text-laravel-red px-3 py-1 rounded-full text-sm font-medium;
+  }
+}

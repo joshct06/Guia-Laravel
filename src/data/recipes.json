@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "title": "Autenticació amb Socialite",
+    "description": "Implementar login amb Google i GitHub",
+    "content": "Aquesta recepta mostra com implementar autenticació OAuth amb Socialite...",
+    "steps": [
+      "Instal·lar el paquet Socialite",
+      "Configurar les credencials a config/services.php",
+      "Crear les rutes necessàries",
+      "Implementar els mètodes del controlador"
+    ],
+    "code": "composer require laravel/socialite",
+    "tags": ["auth", "api", "social"],
+    "difficulty": "Mitjà",
+    "time": "30 min"
+  },
+  {
+    "id": 2,
+    "title": "Paginació amb Eloquent",
+    "description": "Implementar paginació de resultats",
+    "content": "Mostra com paginar resultats de consultes Eloquent...",
+    "steps": [
+      "Utilitzar el mètode paginate()",
+      "Mostrar els enllaços a la vista Blade",
+      "Personalitzar el nombre d'ítems per pàgina"
+    ],
+    "code": "$users = User::paginate(15);",
+    "tags": ["eloquent", "database"],
+    "difficulty": "Bàsic",
+    "time": "10 min"
+  },
+  {
+    "id": 3,
+    "title": "Caché de consultes",
+    "description": "Millorar rendiment amb caché",
+    "content": "Com implementar caché per a consultes freqüents...",
+    "steps": [
+      "Utilitzar Cache::remember()",
+      "Definir temps d'expiració",
+      "Invalidar la caché quan es modifiquin dades"
+    ],
+    "code": "$users = Cache::remember('users', 3600, function () {\n    return User::all();\n});",
+    "tags": ["performance", "cache"],
+    "difficulty": "Mitjà",
+    "time": "20 min"
+  },
+  {
+    "id": 4,
+    "title": "Validació de formularis",
+    "description": "Validar dades d'entrada",
+    "content": "Com validar dades de formularis de manera segura...",
+    "steps": [
+      "Crear Request personalitzat",
+      "Definir regles de validació",
+      "Mostrar errors a la vista"
+    ],
+    "code": "public function rules()\n{\n    return [\n        'email' => 'required|email|unique:users',\n        'password' => 'required|min:8'\n    ];\n}",
+    "tags": ["validation", "forms"],
+    "difficulty": "Bàsic",
+    "time": "15 min"
+  },
+  {
+    "id": 5,
+    "title": "Creació de comandes Artisan",
+    "description": "Crear comandes personalitzades",
+    "content": "Com crear comandes CLI personalitzades per a tasques automàtiques...",
+    "steps": [
+      "Crear la comanda amb Artisan",
+      "Definir la signatura",
+      "Implementar la lògica a handle()"
+    ],
+    "code": "php artisan make:command SendNewsletter",
+    "tags": ["artisan", "cli"],
+    "difficulty": "Avançat",
+    "time": "25 min"
+  },
+  {
+    "id": 6,
+    "title": "Events i Listeners",
+    "description": "Implementar sistema d'esdeveniments",
+    "content": "Com utilitzar events i listeners per desacoblar la lògica...",
+    "steps": [
+      "Crear l'event",
+      "Crear el listener",
+      "Registrar a EventServiceProvider",
+      "Disparar l'event"
+    ],
+    "code": "event(new OrderShipped($order));",
+    "tags": ["events", "architecture"],
+    "difficulty": "Avançat",
+    "time": "30 min"
+  }
+]

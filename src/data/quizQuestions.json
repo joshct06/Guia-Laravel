@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "Què és Laravel?",
+    "options": [
+      "Un llenguatge de programació",
+      "Un framework PHP",
+      "Un sistema operatiu",
+      "Una base de dades"
+    ],
+    "correct": 1,
+    "explanation": "Laravel és un framework PHP modern que facilita el desenvolupament d'aplicacions web."
+  },
+  {
+    "id": 2,
+    "question": "Quin ORM inclou Laravel per defecte?",
+    "options": [
+      "Doctrine",
+      "Eloquent",
+      "Propel",
+      "RedBean"
+    ],
+    "correct": 1,
+    "explanation": "Eloquent és l'ORM que ve integrat amb Laravel per treballar amb bases de dades."
+  },
+  {
+    "id": 3,
+    "question": "Quina comanda s'utilitza per crear un nou projecte Laravel?",
+    "options": [
+      "laravel new project-name",
+      "composer create-project laravel/laravel project-name",
+      "php artisan new project-name",
+      "totes les anteriors"
+    ],
+    "correct": 1,
+    "explanation": "La forma correcta és 'composer create-project laravel/laravel project-name'."
+  },
+  {
+    "id": 4,
+    "question": "On es defineixen les rutes en Laravel?",
+    "options": [
+      "app/Controllers/RouteController.php",
+      "routes/web.php",
+      "config/routes.php",
+      "public/index.php"
+    ],
+    "correct": 1,
+    "explanation": "Les rutes web es defineixen principalment al fitxer routes/web.php."
+  },
+  {
+    "id": 5,
+    "question": "Què fa la comanda 'php artisan serve'?",
+    "options": [
+      "Crea un servidor de producció",
+      "Inicia el servidor de desenvolupament",
+      "Instala dependències",
+      "Genera documentació"
+    ],
+    "correct": 1,
+    "explanation": "Inicia un servidor de desenvolupament local a http://localhost:8000."
+  }
+]

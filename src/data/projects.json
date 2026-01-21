@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "title": "Gestor de Continguts (CMS)",
+    "description": "Sistema de gestió de continguts per a blogs o webs corporatives",
+    "objective": "Crear un CMS complet amb gestió d'usuaris, articles i categories",
+    "modules": ["Authentication", "Eloquent ORM", "Blade Templates", "File Uploads", "Middleware"],
+    "stack": ["Laravel", "MySQL", "Bootstrap", "JavaScript"],
+    "difficulty": "Mitjà",
+    "features": [
+      "CRUD complet d'articles",
+      "Sistema de categories i etiquetes",
+      "Pujada d'imatges",
+      "Comentaris d'usuaris",
+      "Cercador intern"
+    ],
+    "screenshots": ["cms-1.png", "cms-2.png"]
+  },
+  {
+    "id": 2,
+    "title": "API REST per a Mòbil",
+    "description": "API per a aplicació mòbil de gestió de tasques",
+    "objective": "Desenvolupar una API RESTful segura per a una app de productivitat",
+    "modules": ["API Resources", "JWT Authentication", "Validation", "Testing", "Caching"],
+    "stack": ["Laravel", "MySQL", "JWT", "Postman"],
+    "difficulty": "Avançat",
+    "features": [
+      "Autenticació JWT",
+      "CRUD de tasques",
+      "Filtres i cerca",
+      "Documentació amb Swagger",
+      "Rate limiting"
+    ],
+    "screenshots": ["api-1.png", "api-2.png"]
+  },
+  {
+    "id": 3,
+    "title": "Botiga Online (E-commerce)",
+    "description": "Plataforma de comerç electrònic completa",
+    "objective": "Implementar un sistema de vendes online amb carret de la compra",
+    "modules": ["Session Management", "Payment Gateway", "Email Notifications", "Orders", "Inventory"],
+    "stack": ["Laravel", "MySQL", "Stripe API", "Redis", "Livewire"],
+    "difficulty": "Avançat",
+    "features": [
+      "Catàleg de productes",
+      "Carret de la compra",
+      "Integració amb Stripe",
+      "Seguiment de comandes",
+      "Sistema de cupons"
+    ],
+    "screenshots": ["ecom-1.png", "ecom-2.png"]
+  },
+  {
+    "id": 4,
+    "title": "Sistema de Reserves",
+    "description": "Aplicació per a gestió de reserves en un restaurant",
+    "objective": "Crear un sistema de reserves online amb confirmació per email",
+    "modules": ["Eloquent Relationships", "Email System", "Calendar", "Notifications", "Queues"],
+    "stack": ["Laravel", "MySQL", "Mailtrap", "FullCalendar.js"],
+    "difficulty": "Mitjà",
+    "features": [
+      "Calendari de reserves",
+      "Confirmació per email",
+      "Recordatoris automàtics",
+      "Gestió de taules",
+      "Informes diaris"
+    ],
+    "screenshots": ["booking-1.png", "booking-2.png"]
+  }
+]

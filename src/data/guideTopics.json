@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "Routing",
+    "slug": "routing",
+    "description": "Sistema d'enrutament de Laravel",
+    "content": "El routing en Laravel permet definir les rutes de la teva aplicació web...",
+    "difficulty": "Bàsic",
+    "tags": ["web", "bàsic"],
+    "examples": [
+      "Route::get('/user', [UserController::class, 'index']);",
+      "Route::post('/user', [UserController::class, 'store']);"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Eloquent ORM",
+    "slug": "eloquent",
+    "description": "Sistema Object-Relational Mapping",
+    "content": "Eloquent és l'ORM que inclou Laravel per treballar amb bases de dades...",
+    "difficulty": "Mitjà",
+    "tags": ["database", "orm"],
+    "examples": [
+      "$users = User::where('active', 1)->get();",
+      "$user = User::find(1);"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Blade Templates",
+    "slug": "blade",
+    "description": "Sistema de plantilles",
+    "content": "Blade és el motor de plantilles de Laravel...",
+    "difficulty": "Bàsic",
+    "tags": ["frontend", "views"],
+    "examples": [
+      "@extends('layouts.app')",
+      "@if($user->isAdmin())"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Migrations",
+    "slug": "migrations",
+    "description": "Control de versions de base de dades",
+    "content": "Les migrations són com un control de versions per a la teva base de dades...",
+    "difficulty": "Mitjà",
+    "tags": ["database", "versioning"],
+    "examples": [
+      "php artisan make:migration create_users_table",
+      "Schema::create('users', function (Blueprint $table) {})"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Middleware",
+    "slug": "middleware",
+    "description": "Filtres per a les peticions HTTP",
+    "content": "El middleware proporciona un mecanisme convenient per filtrar les peticions HTTP...",
+    "difficulty": "Mitjà",
+    "tags": ["security", "http"],
+    "examples": [
+      "Route::middleware(['auth'])->group(function () {})",
+      "php artisan make:middleware CheckAge"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Authentication",
+    "slug": "authentication",
+    "description": "Sistema d'autenticació",
+    "content": "Laravel fa que la implementació de l'autenticació sigui senzilla...",
+    "difficulty": "Mitjà",
+    "tags": ["security", "auth"],
+    "examples": [
+      "php artisan make:auth",
+      "Auth::attempt(['email' => $email, 'password' => $password])"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "API Development",
+    "slug": "api",
+    "description": "Creació d'APIs RESTful",
+    "content": "Laravel és excel·lent per construir APIs RESTful modernes...",
+    "difficulty": "Avançat",
+    "tags": ["api", "rest"],
+    "examples": [
+      "Route::apiResource('users', UserController::class);",
+      "return response()->json($users);"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Testing",
+    "slug": "testing",
+    "description": "Proves automatitzades",
+    "content": "Laravel està construït amb les proves en ment...",
+    "difficulty": "Avançat",
+    "tags": ["testing", "quality"],
+    "examples": [
+      "php artisan make:test UserTest",
+      "$this->assertDatabaseHas('users', ['email' => 'test@example.com']);"
+    ]
+  }
+]
